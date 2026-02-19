@@ -1,0 +1,115 @@
+/* CSS reset */
+* {
+  margin: 0;                 /* Remove margens padrão */
+  padding: 0;                /* Remove espaçamentos internos padrão */
+  box-sizing: border-box;    /* Inclui padding e borda no cálculo do tamanho */
+  font-family: Arial, Helvetica, sans-serif; /* Define a fonte padrão */
+}
+
+/* Centraliza tudo na tela */
+body {
+    min-height: 100vh;       /* Altura mínima igual à altura da tela */
+    display: flex;           /* Ativa o Flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;     /* Centraliza verticalmente */
+    background-color: #535353; /* Fundo vermelho */
+}
+
+/* Card principal */
+main {
+    width: 360px;            /* Largura fixa do card */
+    padding: 20px;           /* Espaçamento interno */
+    border: 2px solid #ffffff; /* Borda branca */
+    border-radius: 12px;     /* Cantos arredondados */
+    background-color: #dadada;
+    position: relative; /* cria um contexto de posicionamento que permite que filhos com absolute usem ele como referência, no caso está sendo usado no seletor ".tentativas" */
+    text-align: center;   
+}
+
+/* Título */
+h1{
+    text-align: center;      /* Centraliza o texto */
+    color: #fffb00;          /* Cor amarela do título */
+    margin-bottom: 20px;     /* Espaço abaixo do título */
+    letter-spacing: 1px;
+    text-shadow:
+    -1px -1px 0 #000,
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+}
+
+h3 {
+    color: #00154e;               /* Cor do texto */
+    background-color: #ffffff;    /* Fundo branco */
+    margin-bottom: 20px;          /* Espaço abaixo */
+    display: inline-block;        /*  faz o fundo acompanhar o texto */
+    padding: 6px 12px;            /*  espaço interno */
+    border-radius: 6px;           /*  opcional: cantos arredondados */
+}
+
+/* Formulário */
+form {
+    display: flex;           /* Ativa Flexbox no formulário */
+    flex-direction: column; /* Organiza os elementos em coluna */
+    gap: 12px;               /* Espaço entre os elementos */
+    margin-bottom: 15px;     /* Espaço abaixo do formulário */
+}
+
+
+/* Inputs  */
+input{
+    padding: 10px;           /* Espaçamento interno */
+    border: 2px solid #5b5b5b; /* Borda vermelha clara */
+    border-radius: 8px;      /* Cantos arredondados */
+    font-size: 14px;         /* Tamanho da fonte */
+    outline: none;           /* Remove borda ao focar */
+    text-align: center;
+}
+
+
+/* Botão */
+button{
+    padding: 8px 12px;
+    font-size: 14px;
+    width: 140px;
+    margin: 0 auto; /* centraliza */
+    background-color: #3ac300; /* Fundo verde */
+    color: #fff;             /* Texto branco */
+    font-weight: bold;       /* Texto em negrito */
+    border: none;            /* Remove a borda padrão */
+    border-radius: 8px;      /* Cantos arredondados */
+    cursor: pointer;         /* Cursor de mão ao passar o mouse */
+}
+
+/* Efeito hover do botão */
+button:hover {
+    background-color: #046600; /* Verde mais escuro ao passar o mouse */
+}
+
+.tabela-precos {
+  border-collapse: collapse;
+  width: 100%;                 /* ocupa toda a largura do main */
+  margin: 0 auto 15px;         /* centraliza e dá espaço abaixo */
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;            /* respeita o border-radius */
+  font-size: 14px;
+}
+
+.tabela-precos th,
+.tabela-precos td {
+  border: 1px solid #5b5b5b;   /* combina com os inputs */
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.tabela-precos th {
+  background-color: #4a4a4a;   /* mesma cor do h3 */
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.tabela-precos tr:nth-child(even) {
+  background-color: #f2f2f2;  /* efeito zebrado */
+}
